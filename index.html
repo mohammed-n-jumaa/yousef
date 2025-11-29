@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض سعر - موقع يوسف عبدالله</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 21cm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin: 10px 0;
+        }
+        
+        .header p {
+            color: #7f8c8d;
+            font-size: 16px;
+        }
+        
+        .info-box {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .info-box h3 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        
+        .section {
+            margin: 30px 0;
+            page-break-inside: avoid;
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            border-right: 5px solid #3498db;
+            padding-right: 15px;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .section h3 {
+            color: #34495e;
+            font-size: 20px;
+            margin-top: 25px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        table th {
+            background: #3498db;
+            color: white;
+            padding: 12px;
+            text-align: right;
+            font-weight: bold;
+        }
+        
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            text-align: right;
+        }
+        
+        table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-right: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        
+        .total-box {
+            background: #2c3e50;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+        
+        .total-box .amount {
+            font-size: 42px;
+            color: #3498db;
+            display: block;
+            margin: 10px 0;
+        }
+        
+        ul, ol {
+            padding-right: 25px;
+        }
+        
+        li {
+            margin: 10px 0;
+        }
+        
+        .check-item:before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+        
+        .warning-item:before {
+            content: "⚠ ";
+            color: #e74c3c;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+        
+        .timeline {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+        
+        .timeline h4 {
+            color: #3498db;
+            margin: 10px 0;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            text-align: center;
+            color: #7f8c8d;
+        }
+        
+        .payment-schedule {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>عرض سعر تطوير موقع إلكتروني</h1>
+        <p style="font-size: 20px; color: #2c3e50; margin: 15px 0;">موقع يوسف عبدالله | YOS Visuals</p>
+    </div>
+
+    <div class="info-box">
+        <h3>📋 نبذة عن المشروع</h3>
+        <p>تطوير موقع إلكتروني احترافي متكامل يجمع بين عرض الأعمال، بيع الدورات التدريبية، المتجر الإلكتروني، والباكجات الرقمية مع نظام دفع شامل ولوحة تحكم متقدمة.</p>
+        <p><strong>التقنيات المستخدمة:</strong> React (Vite) للواجهة الأمامية + Laravel للخادم الخلفي</p>
+    </div>
+
+    <!-- القسم الأول: نظرة عامة -->
+    <div class="section">
+        <h2>🎯 نظرة عامة على المشروع</h2>
+        
+        <h3>المميزات الرئيسية:</h3>
+        <ul>
+            <li class="check-item">موقع احترافي بالكامل باللغة العربية والانجليزية</li>
+            <li class="check-item">عرض احترافي للأعمال (Portfolio) مع 5 فئات مختلفة</li>
+            <li class="check-item">نظام دورات تدريبية (حضوري + عن بُعد)</li>
+            <li class="check-item">بيع الباكجات الرقمية (PDF، ملفات، شروحات)</li>
+            <li class="check-item">متجر إلكتروني متكامل مع Salla</li>
+            <li class="check-item">7 بوابات دفع مختلفة (Apple Pay، مدى، STC Pay، Tap، وغيرها)</li>
+            <li class="check-item">تكامل مع Telegram Bot للتسجيل التلقائي</li>
+            <li class="check-item">لوحة تحكم شاملة لإدارة المحتوى</li>
+            <li class="check-item">نظام حماية متقدم للمحتوى الرقمي</li>
+        </ul>
+    </div>
+
+    <!-- القسم الثاني: تفاصيل الصفحات -->
+    <div class="section">
+        <h2>📄 تفاصيل الصفحات والمكونات</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>الصفحة/المكون</th>
+                    <th>الوصف</th>
+                    <th>التعقيد</th>
+                    <th>الساعات</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>التصميم والتخطيط</strong></td>
+                    <td>Wireframes + UI/UX Design</td>
+                    <td>عالي</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td><strong>الصفحة الرئيسية</strong></td>
+                    <td>Hero section مع فيديو، CTA buttons، قائمة تنقل</td>
+                    <td>متوسط</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة الأعمال</strong></td>
+                    <td>5 فئات، صفحة لكل مشروع، معرض صور وفيديو</td>
+                    <td>عالي</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة الدورات</strong></td>
+                    <td>نظام حجز، Telegram Bot، عرض المحتوى، Token System</td>
+                    <td>عالي جداً</td>
+                    <td>42</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة الباكجات</strong></td>
+                    <td>عرض ملفات PDF، نظام دفع وتحميل، حماية Token</td>
+                    <td>عالي</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td><strong>المتجر</strong></td>
+                    <td>تكامل مع Salla API، عرض المنتجات</td>
+                    <td>متوسط-عالي</td>
+                    <td>22</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة من أنا</strong></td>
+                    <td>السيرة، الإنجازات، المهارات، الشهادات</td>
+                    <td>بسيط</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة التواصل</strong></td>
+                    <td>نموذج اتصال، روابط التواصل الاجتماعي</td>
+                    <td>بسيط</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td><strong>صفحة شركاء النجاح</strong></td>
+                    <td>عرض الشركات والعلامات التجارية</td>
+                    <td>متوسط</td>
+                    <td>11</td>
+                </tr>
+                <tr>
+                    <td><strong>نظام الدفع</strong></td>
+                    <td>7 بوابات دفع، خيارات التقسيط</td>
+                    <td>عالي جداً</td>
+                    <td>42</td>
+                </tr>
+                <tr>
+                    <td><strong>نظام المستخدمين</strong></td>
+                    <td>تسجيل، دخول، صلاحيات</td>
+                    <td>عالي</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td><strong>لوحة التحكم</strong></td>
+                    <td>إدارة شاملة للمحتوى والمستخدمين والإحصائيات</td>
+                    <td>عالي جداً</td>
+                    <td>54</td>
+                </tr>
+                <tr>
+                    <td><strong>التكاملات</strong></td>
+                    <td>Google Analytics، Meta Pixel، SMTP، CDN</td>
+                    <td>متوسط</td>
+                    <td>24</td>
+                </tr>
+                <tr>
+                    <td><strong>الاختبار والتعديلات</strong></td>
+                    <td>اختبار وظيفي، أمان، تعديلات</td>
+                    <td>مهم</td>
+                    <td>26</td>
+                </tr>
+                <tr>
+                    <td><strong>أسبوع احتياطي</strong></td>
+                    <td>تعديلات نهائية، تحسينات، طوارئ</td>
+                    <td>احتياطي</td>
+                    <td>48</td>
+                </tr>
+                <tr style="background: #e8f5e9; font-weight: bold;">
+                    <td colspan="3"><strong>المجموع الكلي</strong></td>
+                    <td><strong>400 ساعة</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- القسم الثالث: المتطلبات التقنية -->
+    <div class="section">
+        <h2>💻 المتطلبات التقنية</h2>
+
+        <h3>Backend & Database:</h3>
+        <ul>
+            <li>نظام مستخدمين متكامل مع صلاحيات</li>
+            <li>API للمحتوى المدفوع</li>
+            <li>نظام Token مع انتهاء صلاحية</li>
+            <li>قاعدة بيانات آمنة للمعاملات</li>
+        </ul>
+
+        <h3>Integration & APIs:</h3>
+        <ul>
+            <li>Telegram Bot API للتسجيل التلقائي</li>
+            <li>Google Analytics & Meta Pixel</li>
+            <li>SMTP للإيميلات</li>
+            <li>7 بوابات دفع (Apple Pay، مدى، Visa/MasterCard، STC Pay، Tap، SADAD، مدفوعات)</li>
+        </ul>
+
+        <h3>Security & Performance:</h3>
+        <ul>
+            <li>SSL/HTTPS Certificate</li>
+            <li>حماية الملفات المدفوعة</li>
+            <li>CDN + Caching للأداء</li>
+            <li>Backup تلقائي</li>
+        </ul>
+    </div>
+
+    <!-- القسم الرابع: الجدول الزمني -->
+    <div class="section">
+        <h2>⏱️ الجدول الزمني للتنفيذ</h2>
+
+        <div class="highlight">
+            <strong>مدة التنفيذ الإجمالية: 6 أسابيع (42-48 يوم تقويمي)</strong>
+            <br>
+            <strong>ساعات العمل:</strong> 4-6 ساعات يومياً | <strong>أيام العمل:</strong> 6 أيام/أسبوع (ما عدا الخميس)
+            <br>
+            <em>* يتضمن أسبوع احتياطي للتعديلات النهائية والطوارئ</em>
+        </div>
+
+        <div class="timeline">
+            <h4>📅 الأسبوع الأول (66 ساعة)</h4>
+            <ul>
+                <li>التصميم والتخطيط الكامل (Wireframes + UI/UX)</li>
+                <li>الصفحة الرئيسية</li>
+                <li>صفحة من أنا والتواصل</li>
+                <li>بداية صفحة الأعمال</li>
+            </ul>
+        </div>
+
+        <div class="timeline">
+            <h4>📅 الأسبوع الثاني (67 ساعة)</h4>
+            <ul>
+                <li>إكمال صفحة الأعمال</li>
+                <li>صفحة شركاء النجاح</li>
+                <li>بداية صفحة الدورات</li>
+                <li>نظام المستخدمين</li>
+            </ul>
+        </div>
+
+        <div class="timeline">
+            <h4>📅 الأسبوع الثالث (67 ساعة)</h4>
+            <ul>
+                <li>إكمال صفحة الدورات + Telegram Bot</li>
+                <li>صفحة الباكجات كاملة</li>
+                <li>بداية المتجر + Salla Integration</li>
+            </ul>
+        </div>
+
+        <div class="timeline">
+            <h4>📅 الأسبوع الرابع (66 ساعة)</h4>
+            <ul>
+                <li>إكمال المتجر</li>
+                <li>نظام الدفع الكامل (7 بوابات)</li>
+                <li>بداية لوحة التحكم</li>
+            </ul>
+        </div>
+
+        <div class="timeline">
+            <h4>📅 الأسبوع الخامس (66 ساعة)</h4>
+            <ul>
+                <li>إكمال لوحة التحكم</li>
+                <li>جميع التكاملات (Analytics, Pixel, SMTP, CDN)</li>
+                <li>الاختبار الشامل</li>
+            </ul>
+        </div>
+
+        <div class="timeline" style="background: #fff3cd; border-right: 4px solid #ffc107;">
+            <h4>📅 الأسبوع السادس - احتياطي (48 ساعة)</h4>
+            <ul>
+                <li>التعديلات النهائية بناءً على الملاحظات</li>
+                <li>تحسينات الأداء والأمان</li>
+                <li>معالجة أي مشاكل طارئة</li>
+                <li>التسليم النهائي والتوثيق</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- القسم الخامس: التكلفة -->
+    <div class="section">
+        <h2>💰 تفاصيل التكلفة</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>البند</th>
+                    <th>التفاصيل</th>
+                    <th>المبلغ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>تطوير الموقع الكامل</strong></td>
+                    <td>400 ساعة عمل شاملة جميع المراحل</td>
+                    <td>15,402 ريال</td>
+                </tr>
+                <tr>
+                    <td><strong>الاستضافة</strong></td>
+                    <td>Hostinger Server (سنوي - US$ 119.40)</td>
+                    <td>448 ريال</td>
+                </tr>
+                <tr>
+                    <td><strong>الخدمات المساعدة</strong></td>
+                    <td>SMTP، CDN وخدمات أخرى (3 أشهر)</td>
+                    <td>150 ريال</td>
+                </tr>
+                <tr style="background: #2c3e50; color: white; font-size: 18px;">
+                    <td colspan="2"><strong>المجموع الإجمالي</strong></td>
+                    <td><strong>16,000 ريال</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="total-box">
+            التكلفة الإجمالية للمشروع
+            <span class="amount">16,000 ريال سعودي</span>
+            (شاملة جميع التكاليف)
+        </div>
+
+        <div class="payment-schedule">
+            <h3>💳 جدول الدفعات</h3>
+            <table>
+                <tr>
+                    <th>الدفعة</th>
+                    <th>التوقيت</th>
+                    <th>النسبة</th>
+                    <th>المبلغ</th>
+                </tr>
+                <tr>
+                    <td><strong>الدفعة المقدمة</strong></td>
+                    <td>عند البدء بالمشروع والتوقيع على العقد</td>
+                    <td>50%</td>
+                    <td>8,000 ريال</td>
+                </tr>
+                <tr>
+                    <td><strong>الدفعة النهائية</strong></td>
+                    <td>عند التسليم النهائي واستلام المشروع كاملاً</td>
+                    <td>50%</td>
+                    <td>8,000 ريال</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="highlight" style="background: #fff3cd; margin-top: 30px;">
+            <h3>💳 عمولات بوابات الدفع (Tap Payments)</h3>
+            <p><strong>ملاحظة مهمة:</strong> العمولات التالية يتم خصمها من كل عملية دفع وتُدفع لمنصة Tap مباشرة (غير مشمولة في سعر المشروع):</p>
+            
+            <table style="margin-top: 15px;">
+                <thead>
+                    <tr>
+                        <th style="width: 35%;">وسيلة الدفع</th>
+                        <th>العمولة التقريبية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Visa / MasterCard</strong></td>
+                        <td>2.75% + (0.5 - 1 ريال) لكل عملية</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Apple Pay</strong></td>
+                        <td>2.75% + (0.5 - 1 ريال) لكل عملية</td>
+                    </tr>
+                    <tr>
+                        <td><strong>مدى (Mada)</strong></td>
+                        <td>1.75% + 1 ريال لكل عملية</td>
+                    </tr>
+                    <tr>
+                        <td><strong>STC Pay</strong></td>
+                        <td>2.5% - 3% لكل عملية</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tap / تابي (التقسيط)</strong></td>
+                        <td>4% - 6% لكل عملية</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SADAD</strong></td>
+                        <td>2% - 3% لكل عملية</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p style="margin-top: 15px; font-size: 14px; color: #856404;">
+                <strong>مثال توضيحي:</strong> إذا قام عميل بشراء دورة بقيمة 1,000 ريال عبر Visa، سيتم خصم حوالي 28.5 - 29 ريال كعمولة لـ Tap، ويصلك 971 - 971.5 ريال.
+            </p>
+        </div>
+    </div>
+
+    <!-- القسم السادس: المسلمات -->
+    <div class="section">
+        <h2>📦 المسلمات (Deliverables)</h2>
+        
+        <h3>سيتم تسليم العميل:</h3>
+        <ol>
+            <li><strong>الموقع الكامل:</strong> جاهز للعمل على السيرفر</li>
+            <li><strong>لوحة التحكم:</strong> مع دليل استخدام مفصل</li>
+            <li><strong>الكود المصدري:</strong> جميع ملفات المشروع</li>
+            <li><strong>قاعدة البيانات:</strong> مع نسخة احتياطية</li>
+            <li><strong>التوثيق الفني:</strong> دليل تقني شامل</li>
+            <li><strong>دليل المستخدم:</strong> باللغة العربية</li>
+            <li><strong>تدريب أساسي:</strong> على استخدام لوحة التحكم (ساعتين)</li>
+        </ol>
+    </div>
+
+    <!-- القسم السابع: الشروط والأحكام -->
+    <div class="section">
+        <h2>📜 الشروط والأحكام</h2>
+
+        <h3>✅ يشمل العرض:</h3>
+        <ul>
+            <li class="check-item">تطوير كامل حسب المواصفات المذكورة</li>
+            <li class="check-item">تصميم UI/UX احترافي</li>
+            <li class="check-item">تكامل جميع الأنظمة المطلوبة</li>
+            <li class="check-item">اختبار شامل قبل التسليم</li>
+            <li class="check-item">دعم فني لمدة 14 يوم بعد التسليم</li>
+            <li class="check-item">تعديلات مجانية خلال فترة التطوير (حسب المتفق عليه)</li>
+            <li class="check-item">أسبوع احتياطي للتعديلات النهائية</li>
+        </ul>
+
+        <h3>⚠️ لا يشمل العرض:</h3>
+        <ul>
+            <li class="warning-item">إنشاء المحتوى (النصوص، الصور، الفيديوهات)</li>
+            <li class="warning-item">رسوم بوابات الدفع الشهرية</li>
+            <li class="warning-item">تكاليف APIs الشهرية بعد 3 أشهر</li>
+            <li class="warning-item">التعديلات الكبيرة بعد التسليم النهائي</li>
+            <li class="warning-item">التسويق أو SEO</li>
+        </ul>
+
+        <h3>📌 ملاحظات مهمة:</h3>
+        <ul>
+            <li>أي تعديلات أو إضافات خارج النطاق المتفق عليه ستكون بتكلفة إضافية</li>
+            <li>التأخير في تقديم المحتوى من العميل قد يؤثر على الجدول الزمني</li>
+            <li>مدة الدعم الفني المجاني: 14 يوم فقط بعد التسليم النهائي</li>
+            <li>التدريب الإضافي: 75 ريال/ساعة</li>
+            <li>الأسبوع الاحتياطي مخصص للتعديلات النهائية والطوارئ</li>
+        </ul>
+    </div>
+
+    <!-- القسم الثامن: التوصيات -->
+    <div class="section">
+        <h2>💡 التوصيات والمقترحات</h2>
+
+        <div class="highlight">
+            <h3>للحصول على أفضل النتائج، نوصي بـ:</h3>
+            <ul>
+                <li>تجهيز جميع المحتويات (نصوص، صور، فيديوهات) قبل البدء</li>
+                <li>تحديد الشركات المراد عرضها في "شركاء النجاح"</li>
+                <li>الاجتماع الأسبوعي لمراجعة التقدم</li>
+                <li>اختبار الموقع تدريجياً أثناء التطوير</li>
+                <li>تجهيز حسابات:  Telegram Bot، بوابات الدفع</li>
+            </ul>
+        </div>
+
+      
+    </div>
+
+    <!-- التذييل -->
+    <div class="footer">
+     
+    </div>
+
+    <script>
+        // Print functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add print button
+            const printBtn = document.createElement('button');
+            printBtn.innerHTML = '🖨️ طباعة العرض';
+            printBtn.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                left: 20px;
+                background: #3498db;
+                color: white;
+                border: none;
+                padding: 15px 30px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: bold;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+                z-index: 1000;
+            `;
+            printBtn.onclick = () => window.print();
+            document.body.appendChild(printBtn);
+
+            // Hide print button when printing
+            window.onbeforeprint = () => printBtn.style.display = 'none';
+            window.onafterprint = () => printBtn.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
